@@ -1378,6 +1378,35 @@
     .music-toggle[hidden] { display:none; }
     @media (max-width:600px) { .music-toggle { right:13px; bottom:14px; padding:10px 13px; } }
 
+  
+    /* Opening cover flowers: keep them visible above the photo and overlay,
+       while keeping the title card and invitation button in front. */
+    #cover > .flower-sprig {
+      display:block !important;
+      visibility:visible !important;
+      opacity:1 !important;
+      z-index:3 !important;
+      pointer-events:none;
+    }
+    #cover > .sprig-tl {
+      top:8px !important;
+      left:4px !important;
+      width:clamp(118px, 22vw, 178px) !important;
+    }
+    #cover > .sprig-br {
+      right:4px !important;
+      bottom:8px !important;
+      width:clamp(126px, 24vw, 190px) !important;
+    }
+    #cover > .cover-frame {
+      position:relative;
+      z-index:4 !important;
+    }
+    @media(max-width:520px) {
+      #cover > .sprig-tl { top:4px !important; left:0 !important; width:126px !important; }
+      #cover > .sprig-br { right:0 !important; bottom:4px !important; width:136px !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -1458,7 +1487,7 @@
       <div class="flower-sprig sprig-message-tr" aria-hidden="true"><img src="bougainvillea-corner.webp" alt="" /></div>
       <div class="flower-sprig sprig-message-bl-extra" aria-hidden="true"><img src="bougainvillea-corner.webp" alt="" /></div>
       <p class="message-text reveal">
-        With the blessings of our elders and a lot of love, we invite you to <em>celebrate with us</em> as we begin our forever, over three days of music, turmeric and togetherness.
+        With the blessings of our elders and surrounded by the people we hold dear, we invite you to <em>celebrate with us</em> as we begin our forever—three days filled with love, laughter and cherished memories.
       </p>
       <p class="presence-note reveal">YOUR PRESENCE IS THE ONLY GIFT WE WISH FOR</p>
     </section>
@@ -1489,12 +1518,12 @@
           </div>
           <div>
             <div class="detail-label">TIME</div>
-            <div class="detail-value"><em>To be added</em></div>
+            <div class="detail-value">7:30 PM</div>
           </div>
         </div>
         <div class="event-actions">
           <a href="#" class="event-link save-date" data-title="Engagement & Sangeet" data-date="20270207">SAVE THE DATE</a>
-          <a href="#" class="event-link">VIEW MAP</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Lutyens%27+Hotel%2C+Chhatarpur%2C+New+Delhi" class="event-link" target="_blank" rel="noopener noreferrer">VIEW MAP</a>
         </div>
       </div>
 
@@ -1511,7 +1540,7 @@
           </div>
           <div>
             <div class="detail-label">TIME</div>
-            <div class="detail-value"><em>To be added</em></div>
+            <div class="detail-value">9:00 AM</div>
           </div>
         </div>
         <div class="event-actions">
@@ -1532,12 +1561,12 @@
           </div>
           <div>
             <div class="detail-label">TIME</div>
-            <div class="detail-value"><em>To be added</em></div>
+            <div class="detail-value">7:00 PM</div>
           </div>
         </div>
         <div class="event-actions">
           <a href="#" class="event-link save-date" data-title="The Wedding" data-date="20270209">SAVE THE DATE</a>
-        </div>
+         <a href="https://www.google.com/maps/search/?api=1&query=Lutyens%27+Hotel%2C+Chhatarpur%2C+New+Delhi" class="event-link" target="_blank" rel="noopener noreferrer">VIEW MAP</a></div>
       </div>
     </section>
 
@@ -1643,7 +1672,7 @@
         <div class="rsvp-eyebrow">KINDLY RESPOND</div>
         <h2 class="rsvp-title">Will you<br><em>join us?</em></h2>
         <p class="rsvp-desc">
-          Choose the celebrations you can join, let us know your guest count, and send us a little note.
+          Let us know which celebrations you'll be joining. We can't wait to celebrate these special moments with you.
         </p>
       </div>
 
