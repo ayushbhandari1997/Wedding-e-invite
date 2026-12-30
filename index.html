@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="invite-locked">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -33,6 +33,11 @@
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+    html.invite-locked, html.invite-locked body { overflow: hidden; height: 100%; }
+    html.invite-locked body { touch-action: none; }
+    html.invite-locked .invite-wrapper { height: 100vh; overflow: hidden; }
+    .invite-interlude { background: #f7efe6; color: #2f6868; text-align:center; padding: 19px 22px; }
+    .invite-interlude .ribbon-track { animation: none !important; transform:none !important; white-space:normal; font-family:var(--font-sans); font-size:.58rem; letter-spacing:.18em; text-transform:uppercase; }
 
     body {
       background-color: #e6dfd6;
@@ -1448,10 +1453,10 @@
       <div class="flower-sprig sprig-hero-tr" aria-hidden="true"><img src="bougainvillea-corner.webp" alt="" /></div>
       <div class="arch-frame-outer reveal-scale">
         <div class="arch-photo">
-          <img src="arch.jpg" alt="Shreya and Ayush under the carved arch" />
+          <img src="arch.jpg" alt="Shreya and Ayush together beneath an ornate arch" />
         </div>
       </div>
-      <div class="date-display reveal">Tuesday <span>/</span> 9 February 2027</div>
+      <div class="date-display reveal">9 February 2027</div>
       <div class="hotel-label reveal">Lutyens' Hotel</div>
 
       <div class="countdown-title reveal">UNTIL WE SAY I DO</div>
@@ -1475,11 +1480,9 @@
       </div>
     </section>
 
-    <!-- Ribbon -->
-    <div class="ribbon">
-      <div class="ribbon-track">
-        Haldi &nbsp;✦&nbsp; Chooda &nbsp;✦&nbsp; Pheras &nbsp;✦&nbsp; Engagement &nbsp;✦&nbsp; Sangeet &nbsp;✦&nbsp; Haldi &nbsp;✦&nbsp; Chooda &nbsp;✦&nbsp; Pheras &nbsp;✦&nbsp; Engagement &nbsp;✦&nbsp; Sangeet &nbsp;✦&nbsp;
-      </div>
+    <!-- Elegant interlude -->
+    <div class="ribbon invite-interlude">
+      <div class="ribbon-track">A celebration of love · laughter · and a lifetime together</div>
     </div>
 
     <!-- 3. Invitation Message -->
@@ -1487,9 +1490,9 @@
       <div class="flower-sprig sprig-message-tr" aria-hidden="true"><img src="bougainvillea-corner.webp" alt="" /></div>
       <div class="flower-sprig sprig-message-bl-extra" aria-hidden="true"><img src="bougainvillea-corner.webp" alt="" /></div>
       <p class="message-text reveal">
-        With the blessings of our elders and surrounded by the people we hold dear, we invite you to <em>celebrate with us</em> as we begin our forever—three events filled with love, laughter and cherished memories.
+        With the love and blessings of our families, we would be delighted to have our favourite people by our side. Join us for an evening of music, heartfelt moments and joyful memories as we begin our <em>happily ever after</em>.
       </p>
-      <p class="presence-note reveal">YOUR PRESENCE IS THE ONLY GIFT WE WISH FOR</p>
+      <p class="presence-note reveal">Your presence would mean the world to us. We can’t wait to celebrate this beautiful beginning with you.</p>
     </section>
 
     <!-- 4. Events -->
@@ -1502,7 +1505,7 @@
 
       <div class="events-header reveal">
         <div class="eyebrow">THE CELEBRATIONS</div>
-        <h2 class="events-title">Three occasions,<em>two days</em></h2>
+        <h2 class="events-title">Two hearts,<em>one beautiful celebration</em></h2>
       </div>
 
       <div class="event-card reveal">
@@ -1524,27 +1527,6 @@
         <div class="event-actions">
           <a href="#" class="event-link save-date" data-title="Engagement & Sangeet" data-date="20270207">SAVE THE DATE</a>
           <a href="https://www.google.com/maps/search/?api=1&query=Lutyens%27+Hotel%2C+Chhatarpur%2C+New+Delhi" class="event-link" target="_blank" rel="noopener noreferrer">VIEW MAP</a>
-        </div>
-      </div>
-
-      <div class="event-card reveal">
-        <div class="event-date-row">
-          <span class="event-day">09</span>
-          <span class="event-month-day">FEB · TUE</span>
-        </div>
-        <h3 class="event-name">Haldi &amp; Chooda</h3>
-        <div class="event-details">
-          <div>
-            <div class="detail-label">VENUE</div>
-            <div class="detail-value"><em>At home (address to be added)</em></div>
-          </div>
-          <div>
-            <div class="detail-label">TIME</div>
-            <div class="detail-value">9:00 AM</div>
-          </div>
-        </div>
-        <div class="event-actions">
-          <a href="#" class="event-link save-date" data-title="Haldi & Chooda" data-date="20270209">SAVE THE DATE</a>
         </div>
       </div>
 
@@ -1588,28 +1570,28 @@
         <div class="timeline-progress" id="timeline-progress"></div>
 
         <div class="chapter reveal">
-          <div class="chapter-eyebrow">CHAPTER ONE</div>
+          
           <h3 class="chapter-title">We met at <em>MDI</em></h3>
           <p class="chapter-text">
-            Two people, one campus, back-to-back classes and endless assignments. Somewhere in the rush, friendship slowly became the one person each of us looked for in a crowd.
+            We first noticed each other at MDI, but neither of us was quite brave enough to make the first move. Between packed class schedules, assignments and campus life, we kept crossing paths—until a novel gave us the perfect excuse to finally break the ice.
           </p>
         </div>
 
         <div class="chapter reveal">
-          <div class="chapter-eyebrow">CHAPTER TWO</div>
+          
           <h3 class="chapter-title">Then came <em>Paris</em></h3>
           <p class="chapter-text">
-            Far from home, over long walks and longer conversations, friends became a couple. Paris is where we said yes to each other.
+            What began with a conversation soon turned into long walks through the streets of Paris, where the hours slipped by and every conversation brought us closer. Somewhere along those walks, we found our answer—and said yes to a future together.
           </p>
         </div>
 
         <div class="chapter reveal">
-          <div class="chapter-eyebrow">CHAPTER THREE</div>
           <h3 class="chapter-title">Now, <em>forever</em></h3>
           <p class="chapter-text">
-            On 9 February 2027 we take the pheras, and we would love for you to be there for the next chapter.
+            On 9 February 2027, we take the pheras and begin our forever. We would love for you to be there, share in our joy and bless us as we take this next step together.
           </p>
         </div>
+
       </div>
     </section>
 
@@ -1658,89 +1640,13 @@
       </div>
     </section>
 
-    <!-- 7. Detailed RSVP Section -->
-    <section class="rsvp-section" id="rsvp">
-      <div class="flower-sprig sprig-rsvp-midleft" aria-hidden="true"><img src="bougainvillea-corner.webp" alt="" /></div>
-      <div class="flower-sprig sprig-rsvp-tl">
-        <img src="bougainvillea-corner.webp" alt="" onerror="this.style.display='none'" />
-      </div>
-      <div class="flower-sprig sprig-rsvp-br">
-        <img src="bougainvillea-corner.webp" alt="" onerror="this.style.display='none'" />
-      </div>
-
-      <div class="rsvp-head reveal">
-        <div class="rsvp-eyebrow">KINDLY RESPOND</div>
-        <h2 class="rsvp-title">Will you<br><em>join us?</em></h2>
-        <p class="rsvp-desc">
-          Let us know which celebrations you'll be joining. We can't wait to celebrate these special moments with you.
-        </p>
-      </div>
-
-      <div class="rsvp-form reveal"><div class="rsvp-form-card">
-        <div>
-          <label class="field-label" for="guest-name">YOUR NAME</label>
-          <input id="guest-name" class="rsvp-input" type="text" placeholder="e.g. Priya Sharma" />
-        </div>
-
-        <div>
-          <span class="field-label">PLEASE JOIN US FOR</span>
-          <div class="event-choice-list" id="event-pills">
-            <button type="button" class="event-choice" data-event="Engagement & Sangeet" aria-pressed="false">
-              <span class="choice-check" aria-hidden="true">✓</span>
-              <span class="choice-copy"><strong>Engagement &amp; Sangeet</strong><small>Sunday · 7 February</small></span>
-              <span class="choice-arrow" aria-hidden="true">↗</span>
-            </button>
-            <button type="button" class="event-choice" data-event="Haldi & Chooda" aria-pressed="false">
-              <span class="choice-check" aria-hidden="true">✓</span>
-              <span class="choice-copy"><strong>Haldi &amp; Chooda</strong><small>Tuesday · 9 February</small></span>
-              <span class="choice-arrow" aria-hidden="true">↗</span>
-            </button>
-            <button type="button" class="event-choice" data-event="The Wedding" aria-pressed="false">
-              <span class="choice-check" aria-hidden="true">✓</span>
-              <span class="choice-copy"><strong>The Wedding</strong><small>Tuesday · 9 February</small></span>
-              <span class="choice-arrow" aria-hidden="true">↗</span>
-            </button>
-          </div>
-        </div>
-
-        <div>
-          <span class="field-label">NUMBER OF GUESTS</span>
-          <div class="guest-stepper" role="group" aria-label="Number of guests">
-            <button type="button" class="stepper-btn" id="guest-minus" aria-label="Remove one guest">−</button>
-            <output class="guest-count-display" id="guest-count" aria-live="polite">1 <span>GUEST</span></output>
-            <button type="button" class="stepper-btn" id="guest-plus" aria-label="Add one guest">+</button>
-          </div>
-        </div>
-
-        <div class="rsvp-preview-box" id="rsvp-preview">
-          Hi Shreya &amp; Ayush! Priya Sharma here. I will be attending: Engagement &amp; Sangeet, The Wedding (1 guest). Can’t wait to celebrate with you!
-        </div>
-
-        <div class="rsvp-action-row">
-          <button type="button" class="copy-msg-btn" id="copy-rsvp-btn">COPY MESSAGE</button>
-        </div>
-
-        <div class="reach-out-grid">
-          <div class="reach-pill">
-            <div class="reach-pill-label">REACH OUT TO</div>
-            <div class="reach-pill-value">Name · phone to be added</div>
-          </div>
-          <div class="reach-pill">
-            <div class="reach-pill-label">REACH OUT TO</div>
-            <div class="reach-pill-value">Name · phone to be added</div>
-          </div>
-        </div>
-      </div></div>
-    </section>
-
     <!-- 8. Closing "See You There" Section -->
     <section class="closing-section" id="closing">
       <div class="flower-sprig sprig-closing-tl" aria-hidden="true"><img src="bougainvillea-corner.webp" alt="" /></div>
       <div class="flower-sprig sprig-closing-br" aria-hidden="true"><img src="bougainvillea-corner.webp" alt="" /></div>
       <div class="closing-content reveal">
-        <h2 class="see-you-script">See you there</h2>
-        <div class="closing-families">WITH LOVE, THE FAMILIES OF SHREYA &amp; AYUSH</div>
-        <div class="closing-hashtag">#HashtagToBeAdded</div>
+        <h2 class="see-you-script">We hope to see you there</h2>
+        <div class="closing-families">Best regards,<br>Ghai &amp; Bhandari Family</div>
       </div>
     </section>
 
@@ -1748,7 +1654,6 @@
     <nav class="bottom-nav hidden" id="bottom-nav">
       <a href="#events">EVENTS</a>
       <a href="#story">STORY</a>
-      <a href="#rsvp">RSVP</a>
     </nav>
   </div>
 
@@ -1768,6 +1673,7 @@
     const invitationMusic = document.getElementById('invitation-music');
     const musicToggle = document.getElementById('music-toggle');
     const musicLabel = document.getElementById('music-label');
+    musicToggle.hidden = true;
     let musicOn = false;
     let fadeTimer = null;
 
@@ -1823,6 +1729,11 @@
 
     openBtn.addEventListener('click', () => {
       bottomNav.classList.remove('hidden');
+      musicToggle.hidden = false;
+      document.documentElement.classList.remove('invite-locked');
+      document.body.style.touchAction = 'auto';
+      document.querySelector('.invite-wrapper').style.height = 'auto';
+      document.querySelector('.invite-wrapper').style.overflow = 'visible';
       startInvitationMusic();
       document.getElementById('hero').scrollIntoView({ behavior: 'smooth' });
     });
@@ -1926,62 +1837,6 @@
         URL.revokeObjectURL(url);
         showToast('Added to calendar!');
       });
-    });
-
-    /* 6. Interactive RSVP Builder */
-    const nameInput = document.getElementById('guest-name');
-    const guestCountDisplay = document.getElementById('guest-count');
-    const minusGuest = document.getElementById('guest-minus');
-    const plusGuest = document.getElementById('guest-plus');
-    const eventChoices = document.querySelectorAll('.event-choice');
-    const preview = document.getElementById('rsvp-preview');
-    const copyBtn = document.getElementById('copy-rsvp-btn');
-    let guestCount = 1;
-
-    eventChoices.forEach(choice => {
-      choice.addEventListener('click', () => {
-        const selected = choice.classList.toggle('selected');
-        choice.setAttribute('aria-pressed', String(selected));
-        updateRsvpPreview();
-      });
-    });
-
-    function updateGuestCount() {
-      guestCountDisplay.innerHTML = `${guestCount} <span>${guestCount === 1 ? 'GUEST' : 'GUESTS'}</span>`;
-      minusGuest.disabled = guestCount <= 1;
-      plusGuest.disabled = guestCount >= 10;
-      updateRsvpPreview();
-    }
-
-    minusGuest.addEventListener('click', () => {
-      guestCount = Math.max(1, guestCount - 1);
-      updateGuestCount();
-    });
-    plusGuest.addEventListener('click', () => {
-      guestCount = Math.min(10, guestCount + 1);
-      updateGuestCount();
-    });
-
-    function updateRsvpPreview() {
-      const name = nameInput.value.trim() || '[Your name]';
-      const selected = Array.from(document.querySelectorAll('.event-choice.selected')).map(b => b.dataset.event);
-      const eventsText = selected.length ? selected.join(', ') : '[Select the celebrations]';
-      const guestLabel = guestCount === 1 ? '1 guest' : `${guestCount} guests`;
-      preview.textContent =
-        `Hi Shreya & Ayush! ${name} here. I would love to join you for: ${eventsText} (${guestLabel}). Can’t wait to celebrate with you!`;
-    }
-
-    nameInput.addEventListener('input', updateRsvpPreview);
-    updateGuestCount();
-
-    copyBtn.addEventListener('click', async () => {
-      updateRsvpPreview();
-      try {
-        await navigator.clipboard.writeText(preview.textContent);
-        showToast('RSVP message copied!');
-      } catch {
-        showToast('Select and copy the message above');
-      }
     });
 
     /* 7. Falling Petals */
